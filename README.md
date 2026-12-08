@@ -38,3 +38,5 @@ Node 22 or later. The only runtime dependency is
 ## License
 
 Apache-2.0, see `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+
+Envertech and its logo are trademarks of Envertech. This integration is unofficial and is not affiliated with, endorsed or sponsored by Envertech.

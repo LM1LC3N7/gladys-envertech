@@ -63,3 +63,5 @@ integrations [gladys-omnik](https://github.com/LM1LC3N7/gladys-omnik),
 [gladys-apsystems](https://github.com/LM1LC3N7/gladys-apsystems) and
 [gladys-p1-monitor](https://github.com/LM1LC3N7/gladys-p1-monitor), same
 project, Apache-2.0.
+
+Envertech and its logo are trademarks of Envertech. This integration is unofficial and is not affiliated with, endorsed or sponsored by Envertech.

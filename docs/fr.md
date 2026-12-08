@@ -128,3 +128,5 @@ sont gardés dans `/data`.
 Tickets et pull requests : <https://github.com/LM1LC3N7/gladys-envertech>. Si
 vous avez un EVT800, les journaux de l’intégration (de jour et de nuit, numéros
 de série masqués) aident beaucoup.
+
+Envertech et son logo sont des marques d'Envertech. Cette intégration est non officielle, sans lien avec Envertech ni approuvée par Envertech.

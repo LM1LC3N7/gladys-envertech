@@ -126,3 +126,5 @@ kept in `/data`.
 Issues and pull requests: <https://github.com/LM1LC3N7/gladys-envertech>. If
 you own an EVT800, the integration logs (by day and at night, with the serial
 numbers hidden) help a lot.
+
+Envertech and its logo are trademarks of Envertech. This integration is unofficial and is not affiliated with, endorsed or sponsored by Envertech.

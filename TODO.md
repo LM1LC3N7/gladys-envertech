@@ -153,6 +153,7 @@ counters`, `base` 0 while they only rise. Every counter lower, right
   gladys-apsystems): all in `DEVICE_FEATURE_UNITS_BY_CATEGORY`.
 - **No custom User-Agent**, no imitation: Node's own sockets.
 - **Gladys version**: `>=5.2.0`, like the other energy integrations.
+- 2026-12-08 — Logo: permitted; no brand or API terms found on https://www.envertec.com (header logo is an icon font, no file); logo = https://www.envertecportal.com/img/logo_en_login.png (EnverPortal, the official portal linked from envertec.com); holder read in the footer of envertec.com: Copyright © 2023 Envertech.
 
 ## Ideas
 
