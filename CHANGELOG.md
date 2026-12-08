@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-08
+
 ### Changed
 
 - Cover: the official logo of Envertech (with its trademark notice)
@@ -89,7 +91,8 @@ the notes of the version's GitHub Release.
   connection; the inverter shown offline when the link is lost by day.
 - A device gaining an input never counts the old counter of that input.
 
-[Unreleased]: https://github.com/LM1LC3N7/gladys-envertech/compare/v0.1.6...HEAD
+[Unreleased]: https://github.com/LM1LC3N7/gladys-envertech/compare/v0.1.7...HEAD
+[0.1.7]: https://github.com/LM1LC3N7/gladys-envertech/compare/v0.1.6...v0.1.7
 [0.1.6]: https://github.com/LM1LC3N7/gladys-envertech/compare/v0.1.5...v0.1.6
 [0.1.5]: https://github.com/LM1LC3N7/gladys-envertech/compare/v0.1.4...v0.1.5
 [0.1.4]: https://github.com/LM1LC3N7/gladys-envertech/compare/v0.1.3...v0.1.4
